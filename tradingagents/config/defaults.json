@@ -1,0 +1,34 @@
+{
+    "api": {
+        "base_url": "http://localhost:8000",
+        "username": "admin",
+        "password": "admin123",
+        "timeout_seconds": 30
+    },
+    "frontend": {
+        "base_url": "http://47.100.177.220:3000",
+        "report_path": "/reports/view"
+    },
+    "analysis": {
+        "research_depth": "全面",
+        "market_type": "A股",
+        "language": "zh-CN",
+        "quick_model": "deepseek-v4-pro",
+        "deep_model": "deepseek-v4-pro",
+        "selected_analysts": ["market", "fundamentals", "news", "social"],
+        "include_sentiment": true,
+        "include_risk": true
+    },
+    "polling": {
+        "interval_seconds": 5,
+        "max_wait_seconds": 1800
+    },
+    "cache": {
+        "stock_list_ttl_hours": 24,
+        "stock_map_file": "config/stock_map.json",
+        "stock_list_cache_file": "scripts/stock_list_cache.json"
+    },
+    "searxng": {
+        "base_url": "http://localhost:8080"
+    }
+}
